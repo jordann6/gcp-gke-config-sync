@@ -32,13 +32,15 @@ jobs:
   # into a JSON blob nobody reads on review, and it silently absorbs the next
   # finding too.
   static:
-    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@v1
+    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@9061506066bee3e831bd4204909171e2d78c6243 # v1.12.0
     with:
+      guardrails_ref: 9061506066bee3e831bd4204909171e2d78c6243
       terraform_dir: terraform
 
   bootstrap:
-    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@v1
+    uses: jordann6/platform-guardrails/.github/workflows/tf-ci.yml@9061506066bee3e831bd4204909171e2d78c6243 # v1.12.0
     with:
+      guardrails_ref: 9061506066bee3e831bd4204909171e2d78c6243
       terraform_dir: bootstrap
 
   # The guard on the guard.
